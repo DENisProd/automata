@@ -130,3 +130,4 @@ yarn.lock
 # Local development files
 .local
 local/
+node_modules/
